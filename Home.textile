@@ -1,4 +1,6 @@
-  <script LANGUAGE="JavaScript">
+<html> <body>
+  
+<script LANGUAGE="JavaScript">
 
 /*
 * Visit our site at http://www.elahmad.com/ for more code
@@ -90,6 +92,6 @@ document.loveform.output.value=amount+"%";
 
 </FORM></DIV>
   
-  
+  </body></html>
   
   
